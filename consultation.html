@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SERVEX Consultation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="consultation-page">
+      <section class="content-section consultation-section">
+        <div class="section-shell consultation-shell">
+          <div class="consultation-copy">
+            <a class="brand" href="./index.html">SERVEX</a>
+            <p class="eyebrow">BOOK A CONSULTATION</p>
+            <h1>Tell us where the office is getting stretched.</h1>
+            <p class="lede">
+              Share your workflow, team size, and biggest bottleneck. We will map
+              the first automation opportunity for your business.
+            </p>
+            <div class="hero-actions">
+              <a class="secondary-cta" href="./index.html">Back to Home</a>
+            </div>
+          </div>
+
+          <form class="consultation-form">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" />
+            </label>
+            <label>
+              Business name
+              <input type="text" name="business" placeholder="Company name" />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" />
+            </label>
+            <label>
+              Phone
+              <input type="tel" name="phone" placeholder="(555) 555-5555" />
+            </label>
+            <label>
+              Service type
+              <input type="text" name="service-type" placeholder="HVAC, plumbing, electrical..." />
+            </label>
+            <label>
+              Biggest workflow issue
+              <textarea
+                name="problem"
+                rows="5"
+                placeholder="Missed calls, slow follow-up, customer communication, dispatch coordination..."
+              ></textarea>
+            </label>
+            <button class="primary-cta" type="submit">Request Consultation</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
